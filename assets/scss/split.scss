@@ -28,8 +28,8 @@ $animation-duration : 2s;
 // Imports
 //-------------------------------------------------------------------------------
 
-@use "normalize";
-@use "webflow";
-@use "animation";
-@use "fonts";
-@use "content";
+@import "normalize";
+@import "webflow";
+@import "animation";
+@import "fonts";
+@import "content";
